@@ -6,21 +6,23 @@ Windows Portable 核醫排程工作站的正式發行下載區，提供版本說
 
 ## 本版變更
 
-- **歷年人數表**　修正相同月份中斷整份匯入的問題。可勾選要補登的月份，略過空白月份和內容相同的年度彙總。已有 HIS 每日明細的月份預設不勾選。
-- **科務儀表板**　補登後可從年度報表點選月份，在業務概況核對各項檢查人次。年度彙總不含每日明細。
+- **新增或修改**　在「每日排程」開啟該列的「案件操作 → 病人註記」，核對姓名和病歷號。可分行記下日期、發生經過、原因及下次要留意的事項，合計最多 4,000 字。每位病人共用一則註記。點「◇ 有註記」可補充、修改或移除。
+- **再次排程**　匯入名單或手動新增時，姓名和病歷號都相符才顯示註記。只有同名時請輸入病歷號。病歷號相同但姓名不同時，請先核對身分。清單上方的「病人提醒」可查看當日提醒並定位到該列。
+- **紙本與交接**　紙本姓名旁的 ◇ 提醒同仁回到軟體查看。匯出名單、藥師 Excel 和檢討報表不含病人註記。一般「備註」仍會印出，請將內部提醒寫在「病人註記」。
+- **保存範圍**　註記保存在目前工作區並隨完整備份還原。請限制工作區和備份的存取權限。不同工作區不會自動同步。
 
 ## 原機更新
 
 **先儲存並確認備份成功**，記下「軟體更新」顯示的實際資料位置。關閉程式，將原程式及完整資料夾備存到院方核准的位置。
 
-- **v2027.2.0 至 v2027.8.0**　從原捷徑重開，在「軟體更新」按「檢查更新」，看到 v2027.8.1 後按「更新並重新啟動」。
-- **v0.32.1 或 v2027.1.0**　下載[原機更新包](https://github.com/purekboy-ui/nm-schedule-releases/releases/download/v2027.8.1/NM-Schedule-v2027.8.1-update.zip)，只替換原目錄中的 `nm-schedule.exe`，保留 `data`、`WebView2Loader.dll` 和 `update-config.json`。
+- **v2027.2.0 至 v2027.8.1**　從原捷徑重開，在「關於軟體 → 軟體更新」檢查更新，看到 v2027.9.0 後按「更新並重新啟動」。
+- **v0.32.1 或 v2027.1.0**　下載[原機更新包](https://github.com/purekboy-ui/nm-schedule-releases/releases/download/v2027.9.0/NM-Schedule-v2027.9.0-update.zip)，只替換原目錄中的 `nm-schedule.exe`，保留 `data`、`WebView2Loader.dll` 和 `update-config.json`。
 
-使用同一台電腦、同一個 Windows 帳戶及原捷徑。重開後到「關於軟體 → 軟體更新」核對 v2027.8.1 和原資料位置，確認舊排程、未來排程、異動、Ra-223 療程、範本和備份設定。資料空白或路徑不同時，請停止輸入並聯絡資訊室，勿重新匯入或覆寫備份。
+使用同一台電腦、同一個 Windows 帳戶及原捷徑。重開後到「關於軟體 → 軟體更新」核對 v2027.9.0 和原資料位置，確認舊排程、未來排程、異動、Ra-223 療程、範本和備份設定。資料空白或路徑不同時，請停止輸入並聯絡資訊室，勿重新匯入或覆寫備份。
 
-沿用原工作區與備份設定。請保留升級前成對的程式與資料，勿用舊版直接開啟更新後的工作區。
+沿用原工作區與備份設定。請保留升級前成對的程式與資料，舊版無法開啟含病人註記的工作區或備份。
 
-[原機更新核對單（A4 PDF）](https://github.com/purekboy-ui/nm-schedule-releases/releases/download/v2027.8.1/NM-Schedule-v2027.8.1-checklist.pdf)　｜　[新電腦完整安裝包](https://github.com/purekboy-ui/nm-schedule-releases/releases/download/v2027.8.1/NM-Schedule-v2027.8.1-portable.zip)
+[原機更新核對單（A4 PDF）](https://github.com/purekboy-ui/nm-schedule-releases/releases/download/v2027.9.0/NM-Schedule-v2027.9.0-checklist.pdf)　｜　[新電腦完整安裝包](https://github.com/purekboy-ui/nm-schedule-releases/releases/download/v2027.9.0/NM-Schedule-v2027.9.0-portable.zip)
 
 程式內更新會核對清單簽章與主程式雜湊。本版未使用 Windows Authenticode 簽章，若院方限制執行，請洽資訊室。
 
@@ -48,6 +50,6 @@ Windows Portable 核醫排程工作站的正式發行下載區，提供版本說
 
 ## 檔案完整性與版本檢查
 
-每個 Release 附 Portable ZIP 與 `SHA256SUMS-v2027.8.1.txt`，便於核對下載完整性。`latest.json` 與 `latest.json.sig` 供程式使用既有 RSA 公鑰驗證版本資訊。雜湊或版本資訊簽章不等於 Windows Authenticode 簽章，也不保證防毒允許執行。
+每個 Release 附 Portable ZIP 與 `SHA256SUMS-v2027.9.0.txt`，便於核對下載完整性。`latest.json` 與 `latest.json.sig` 供程式使用既有 RSA 公鑰驗證版本資訊。雜湊或版本資訊簽章不等於 Windows Authenticode 簽章，也不保證防毒允許執行。
 
 正式入口固定為 `/releases/latest`；後續版本沿用同一入口。
